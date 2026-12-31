@@ -1,0 +1,74 @@
+name: 问题反馈（Bug）
+description: 报告使用中遇到的问题或异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先查阅[常见问题](https://github.com/smachenike/PDF_TOOL/blob/master/docs/FAQ.md)。
+        **请勿上传未脱敏的合同、证件、客户资料、授权文件或私钥。**
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows 版本
+      placeholder: 例如：Windows 11 24H2 64 位
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: 软件版本
+      description: 可在「帮助与关于」或「设置」中查看。
+      placeholder: 例如：v1.2.2 / 首个公开版本
+    validations:
+      required: true
+  - type: dropdown
+    id: install_type
+    attributes:
+      label: 安装方式
+      options:
+        - 安装版（Setup exe）
+        - 免安装版（zip）
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请按顺序描述从打开软件到问题出现的操作。
+      placeholder: |
+        1. 打开...
+        2. 点击...
+        3. 出现...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+      placeholder: 您认为应该发生什么？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      placeholder: 实际发生了什么？如方便可附上截图（请先打码）。
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 示例文件、截图或诊断信息
+      description: 可上传自行构造的最小示例、脱敏截图，或在软件「帮助与关于」中导出的诊断信息压缩包；上传前请自行确认不含敏感信息。
+      placeholder: 拖入文件或粘贴说明
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认上传内容不含敏感文档、授权文件、私钥或其他个人隐私信息
+          required: true
