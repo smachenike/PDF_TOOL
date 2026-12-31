@@ -65,9 +65,9 @@ PDF ↔ PDF 双栏比对：同步滚动、文字差异高亮、差异列表筛�
 
 每个版本通常提供：
 
-- `PDF工具箱-Setup-*.exe`：Windows 安装版（Inno Setup 安装包）
-- `PDF工具箱-免安装版-*.zip`：解压即可使用的免安装版
-- `SHA256SUMS.txt`：发布文件校验值
+- `PDFToolbox-Setup-*.exe`：Windows 安装版（Inno Setup 安装包）
+- `PDFToolbox-Portable-*.zip`：解压即可使用的免安装版
+- `SHA256SUMS.txt`：发布文件校验值（与 Releases 中的文件名一致）
 
 下载后建议先校验 SHA-256。若 Windows SmartScreen 提示“未知发布者”，请确认文件来自本仓库 Releases，并核对校验值后再运行；后续版本将逐步补充代码签名。
 

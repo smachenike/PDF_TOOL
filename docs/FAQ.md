@@ -4,7 +4,7 @@
 
 ### Q1：在哪里下载最新版？
 
-请前往本仓库的 [Releases](https://github.com/smachenike/PDF_TOOL/releases) 页面下载。每个版本通常会提供安装版（`PDF工具箱-Setup-*.exe`）与免安装版（`PDF工具箱-免安装版-*.zip`），以及 `SHA256SUMS.txt` 校验文件。
+请前往本仓库的 [Releases](https://github.com/smachenike/PDF_TOOL/releases) 页面下载。每个版本通常会提供安装版（`PDFToolbox-Setup-*.exe`）与免安装版（`PDFToolbox-Portable-*.zip`），以及 `SHA256SUMS.txt` 校验文件。
 
 不要把 GitHub 页面上的 “Download ZIP”（源码压缩包入口）当作免安装版；本仓库不含源代码，软件请从 Releases 下载安装包。
 
