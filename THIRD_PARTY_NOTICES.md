@@ -25,7 +25,6 @@
 | pdfminer.six | PDF 文本解析（pdfplumber 依赖） | MIT |
 | cryptography | 加密与证书处理辅助 | Apache-2.0 OR BSD-3-Clause |
 | cffi | cryptography 依赖 | MIT |
-| pycryptodome | 数据加解密与验签辅助 | BSD-2-Clause / Public Domain |
 | pywin32 | 调用本机 Microsoft Office COM 导出 PDF（仅 Windows，可选） | PSF License |
 | LibreOffice（外部程序，不随本软件分发） | Office 转 PDF 的备用转换引擎 | MPL-2.0 |
 | PyInstaller（构建期工具） | 打包 Windows 免安装目录 | GPL-2.0 with bootloader exception |
